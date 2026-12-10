@@ -101,9 +101,9 @@ Rewrite adds **Rewrite** to the Android text-selection menu. Select text in any 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=sanjeevnode&theme=github-dark-blue&hide_border=true">
-  <img src="https://streak-stats.demolab.com/?user=sanjeevnode&hide_border=true&ring=0366D6&fire=0366D6&currStreakLabel=0366D6" alt="Total contributions, current streak and longest streak" width="49%">
+  <img src="https://streak-stats.demolab.com/?user=sanjeevnode&hide_border=true&ring=0366D6&fire=0366D6&currStreakLabel=0366D6" alt="Total contributions, current streak and longest streak" width="59%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sanjeevnode&theme=github_dark">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sanjeevnode&theme=github" alt="Repositories per language" width="49%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sanjeevnode&theme=github" alt="Repositories per language" width="39%">
 </picture>

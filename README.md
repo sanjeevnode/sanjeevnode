@@ -75,6 +75,31 @@
       <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"/>
     </td>
   </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>✍️ Win Rewrite &nbsp;<a href="https://github.com/sanjeevnode/win_rewrite_app">Code ↗</a></h4>
+      Desktop utility that rewrites selected text in place via the Gemini API with a single hotkey. Works in any app, preserves your clipboard, runs from the system tray and ships with an automated Windows installer.<br/><br/>
+      <img src="https://img.shields.io/badge/AutoHotkey_v2-334455?style=flat-square&logo=autohotkey&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
+    </td>
+    <td width="33%" valign="top">
+      <h4>📝 BlogGen &nbsp;<a href="https://blog.sanjeevnode.in/">Live ↗</a></h4>
+      Full-stack blogging platform for writing, managing and publishing posts. Firestore security rules enforce access, Google sign-in for authors, responsive UI with Tailwind CSS and shadcn/ui, deployed on Vercel.<br/><br/>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🔗 Trimly &nbsp;<a href="https://trimly.sanjeevnode.in/">Live ↗</a></h4>
+      Secure, scalable URL shortener with an interactive responsive UI. Built on the Next.js App Router with Server Actions for optimised server-side execution and MongoDB for fast link lookups.<br/><br/>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Server_Actions-000000?style=flat-square&logo=react&logoColor=white"/>
+    </td>
+  </tr>
 </table>
 
 ---

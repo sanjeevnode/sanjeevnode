@@ -1,110 +1,138 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Sanjeev Kumar Singh. Software engineer in Bhopal, India. A pegboard holds tags for Handyman, Locraft, Rewrite, AuthForge and PlanMyTrip." width="100%">
-</picture>
+<div align="center">
+  <a href="https://github.com/sanjeevnode" target="_blank">
+    <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&text=Sanjeev%20Kumar%20Singh&reversal=false&textBg=false&fontSize=48&fontAlignY=40&stroke=000000" width="100%"/>
+  </a>
+</div>
 
-Software Development Engineer II at AlignTogether, Bhopal, with more than 2 years of production work. In my own time, I make tools that run on your device or on your own server.
+<h3 align="center">
+  🚀 Full-Stack Engineer &nbsp;|&nbsp; ☁️ Backend & AWS &nbsp;|&nbsp; 🤖 Applied ML
+</h3>
 
-[sanjeevnode.in](https://sanjeevnode.in) · [LinkedIn](https://www.linkedin.com/in/sanjeevnode/) · [Email](mailto:sanjeevnode@gmail.com) · [Stack Overflow](https://stackoverflow.com/users/sanjeev-singh) · [Kaggle](https://www.kaggle.com/mlbysanjeev)
+<p align="center">
+  Software Development Engineer II at AlignTogether, Bhopal.<br/>
+  2+ years shipping production systems end to end: FastAPI services, AWS serverless pipelines,<br/>
+  Flutter apps on both app stores, and applied ML from dataset pipeline to trained model.
+</p>
 
-## Quote of the day
+<p align="center">
+  <a href="https://sanjeevnode.in"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/sanjeevnode/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:sanjeevnode@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://stackoverflow.com/users/sanjeev-singh"><img src="https://img.shields.io/badge/StackOverflow-F28032?style=for-the-badge&logo=stackoverflow&logoColor=white"/></a>
+  <a href="https://www.kaggle.com/mlbysanjeev"><img src="https://img.shields.io/badge/Kaggle-44BAE8?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
+  <img src="https://komarev.com/ghpvc/?username=sanjeevnode&style=for-the-badge" />
+</p>
+
+---
+
+## 💡 Quote of the Day
+
+<div align="center">
 
 <!--QUOTE_START-->
-> Code is the architecture of thought made visible. Every line you write is a bridge between a problem and a possibility. Keep building, keep breaking, and keep refining—you are crafting the future one function at a time.
+<h3>✨ " "Code is the architecture of thought made visible. Every line you write is a bridge between a problem and a possibility. Keep building, keep breaking, and keep refining—you are crafting the future one function at a time." "</h3>
+
+<em>Last updated: 2026-12-09 17:08 UTC</em>
 <!--QUOTE_END-->
 
-## What I do
+</div>
 
-- **Backends.** I own the data, business and API layers of multi-tenant FastAPI platforms.
-- **Pipelines.** My pipelines use durable queues, idempotent syncs, retries with backoff and dead-letter queues.
-- **Apps.** My Flutter apps are on the Play Store and the App Store.
-- **Machine learning.** I take a project from raw sensor recordings to a trained model that runs on a live stream.
-- **Security.** My projects use zero-knowledge encryption, OAuth2 with PKCE, TOTP multi-factor sign-in and signed webhooks.
+---
 
-## New projects
+## ⚡ What I Do
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h4><a href="https://github.com/sanjeevnode/handyman">Handyman</a></h4>
-      A free Windows app in the system tray. It clears junk files and old build folders, sorts your folders and closes your apps when you stop for the day.<br><br>
-      <code>Windows 10 and 11 · Rust · TypeScript</code>
-    </td>
-    <td width="33%" valign="top">
-      <h4><a href="https://locraft.sanjeevnode.in">Locraft</a></h4>
-      248 tools for images, PDFs, documents, archives, text and data. Every tool runs in your browser, so Locraft never uploads your files.<br><br>
-      <code>Browser · no uploads · Astro · TypeScript</code>
-    </td>
-    <td width="33%" valign="top">
-      <h4><a href="https://github.com/sanjeevnode/droid-rewrite">Rewrite for Android</a></h4>
-      Adds Rewrite to the Android text-selection menu. A Gemini, OpenAI or Anthropic model rewrites the selected text with your own API key.<br><br>
-      <code>Android 8+ · Kotlin · Jetpack Compose</code>
-    </td>
-  </tr>
-</table>
+- 🔹 **Own features end to end:** data, business and API layers of multi-tenant FastAPI platforms
+- 🔹 **Build reliable pipelines:** durable queues, idempotent syncs, backoff retries, dead-lettering
+- 🔹 **Ship cross-platform apps:** Flutter apps published on the Play Store and App Store
+- 🔹 **Apply ML to real data:** from raw sensor recordings to a trained, streaming model
+- 🔹 **Build security-first:** zero-knowledge crypto, OAuth2 + PKCE, TOTP/MFA, signature-verified webhooks
 
-## Earlier projects
+---
+
+## 🚀 Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://app.authforge.sanjeevnode.in/">AuthForge</a></h4>
-      A self-hosted identity platform with TOTP multi-factor sign-in and an OAuth2 + PKCE provider. A Flutter authenticator app makes RFC 6238 codes offline.<br><br>
-      <code>Self-hosted · FastAPI · React · Flutter · PostgreSQL · Redis</code>
+      <h4>🧰 Handyman &nbsp;<a href="https://github.com/sanjeevnode/handyman/releases/latest">Download ↗</a></h4>
+      Free, open-source Windows app that keeps your PC tidy from the system tray. It clears junk files and old build folders, sorts your folders and closes your apps when you stop for the day. Every task is When → If → Do, and tasks run with the window closed.<br/><br/>
+      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white"/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://planmytrip.sanjeevnode.in/">PlanMyTrip</a></h4>
-      Group travel in one place: itineraries, shared expenses, shared albums and payment collection. It has signed Razorpay webhooks, live WebSocket updates and scheduled email reminders.<br><br>
-      <code>Next.js · FastAPI · PostgreSQL · Razorpay · S3</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://mypassword.sanjeevnode.in/">MyPassword</a></h4>
-      A zero-knowledge password vault. All cryptography runs in the browser with AES-256-GCM and Argon2id, so keys never reach the server.<br><br>
-      <code>Next.js · TypeScript · Firebase · WebAssembly</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/sanjeevnode/win_rewrite_app">Rewrite for Windows</a></h4>
-      One hotkey rewrites the selected text in place with the Gemini API, in any app. It keeps your clipboard and runs from the system tray.<br><br>
-      <code>Windows · AutoHotkey v2 · Lua · Gemini API</code>
+      <h4>🗂️ Locraft &nbsp;<a href="https://locraft.sanjeevnode.in/">Live ↗</a></h4>
+      248 tools for images, PDFs, documents, archives, text and developer data, plus everyday calculators and converters. Every tool runs in your browser, so Locraft never uploads your files. It installs as an app and works offline.<br/><br/>
+      <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white"/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+      <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white"/>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://blog.sanjeevnode.in/">BlogGen</a></h4>
-      A blogging platform to write, manage and publish posts. Authors sign in with Google, and Firestore security rules control access.<br><br>
-      <code>Next.js · TypeScript · Firebase · Tailwind CSS</code>
+      <h4>📱 Rewrite for Android &nbsp;<a href="https://github.com/sanjeevnode/droid-rewrite/releases/latest">Download ↗</a></h4>
+      Adds Rewrite to the Android text-selection menu. Select text in any app, tap Rewrite, and a Gemini, OpenAI or Anthropic model rewrites it in the personality you choose. It uses your own API key, with no ads and no tracking.<br/><br/>
+      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"/>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://trimly.sanjeevnode.in/">Trimly</a></h4>
-      A URL shortener on the Next.js App Router. Server Actions do the work on the server, and MongoDB keeps link lookups fast.<br><br>
-      <code>Next.js · Server Actions · MongoDB</code>
+      <h4>🔐 AuthForge &nbsp;<a href="https://app.authforge.sanjeevnode.in/">Live ↗</a></h4>
+      Self-hosted identity platform with TOTP MFA, session and trusted-device management, and a full OAuth2 + PKCE provider so other apps can "Sign in with AuthForge". Includes a Flutter authenticator app with RFC 6238 offline codes.<br/><br/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🧳 PlanMyTrip &nbsp;<a href="https://planmytrip.sanjeevnode.in/">Live ↗</a></h4>
+      Group travel platform: itineraries, expense splitting, shared albums and payment collection. Razorpay with signature-verified idempotent webhooks, direct-to-S3 uploads with background thumbnailing, live activity feed over WebSockets and scheduled SES email reminders.<br/><br/>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+      <img src="https://img.shields.io/badge/AWS_S3-569A31?style=flat-square&logo=amazons3&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🗝 MyPassword &nbsp;<a href="https://mypassword.sanjeevnode.in/">Live ↗</a></h4>
+      Zero-knowledge password vault: all cryptography runs in the browser and keys never reach the server. AES-256-GCM envelope encryption, Argon2id in WebAssembly, auto-lock after inactivity and full re-encryption on master password rotation.<br/><br/>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+      <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white"/>
     </td>
   </tr>
 </table>
 
-## Stack
+---
 
-- **Languages:** Python, Dart, TypeScript, JavaScript, Kotlin, Rust, SQL
-- **Backend:** FastAPI, Flask, Node.js, Express.js, Odoo, SQLAlchemy, REST, WebSockets
-- **Frontend and mobile:** Flutter, BLoC, Jetpack Compose, Next.js, React, Tailwind CSS
-- **Machine learning:** PyTorch, TensorFlow, Keras, OpenCV, YOLOv8, scikit-learn, Pandas, NumPy, FFmpeg
-- **Cloud and DevOps:** AWS (Lambda, EventBridge, SQS, SES, S3, EC2, SageMaker), Docker, Kafka, MQTT, CI/CD
-- **Databases:** PostgreSQL, MySQL, MongoDB, SQLite, Redis, Realm, Hive
+## 🛠 Tech Stack
 
-## GitHub activity
+| | |
+|---|---|
+| 🐍 **Languages** | `Python` • `Dart` • `TypeScript` • `JavaScript` • `SQL` |
+| ⚙️ **Backend** | `FastAPI` • `Flask` • `Node.js` • `Express.js` • `Odoo` • `SQLAlchemy` • `REST` • `WebSockets` |
+| 🎨 **Frontend & Mobile** | `Flutter` • `BLoC` • `Next.js` • `React` • `Tailwind CSS` |
+| 🤖 **AI / ML** | `PyTorch` • `TensorFlow` • `Keras` • `OpenCV` • `YOLOv8` • `Scikit-learn` • `Pandas` • `NumPy` • `FFmpeg` |
+| ☁️ **Cloud & DevOps** | `AWS (Lambda, EventBridge, SQS, SES, S3, EC2, SageMaker)` • `Docker` • `Kafka` • `MQTT` • `CI/CD` |
+| 🗄 **Databases** | `PostgreSQL` • `MySQL` • `MongoDB` • `SQLite` • `Redis` • `Realm` • `Hive` |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sanjeevnode&theme=github_dark">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sanjeevnode&theme=github" alt="Contributions per month, with the totals for stars, commits, pull requests and issues" width="100%">
-</picture>
+---
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=sanjeevnode&theme=github-dark-blue&hide_border=true">
-  <img src="https://streak-stats.demolab.com/?user=sanjeevnode&hide_border=true&ring=0366D6&fire=0366D6&currStreakLabel=0366D6" alt="Total contributions, current streak and longest streak" width="59%">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sanjeevnode&theme=github_dark">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sanjeevnode&theme=github" alt="Repositories per language" width="39%">
-</picture>
+## 📊 GitHub Analytics
+
+<div align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sanjeevnode&theme=github_dark" width="100%" />
+<br/><br/>
+<img src="https://streak-stats.demolab.com/?user=sanjeevnode&theme=github-dark-blue&hide_border=true" width="49%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sanjeevnode&theme=github_dark" width="49%" />
+</div>
+
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&text=⚡%20Engineering%20scalable%20and%20intelligent%20systems.&reversal=false&textBg=false&fontSize=32&fontAlignY=70&stroke=000000&section=footer" width="100%"/>
+</div>

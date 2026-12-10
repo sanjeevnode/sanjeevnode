@@ -53,56 +53,26 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h4>🧰 Handyman &nbsp;<a href="https://github.com/sanjeevnode/handyman/releases/latest">Download ↗</a></h4>
       Free, open-source Windows app that keeps your PC tidy from the system tray. It clears junk files and old build folders, sorts your folders and closes your apps when you stop for the day. Every task is When → If → Do, and tasks run with the window closed.<br/><br/>
       <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/>
       <img src="https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white"/>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h4>🗂️ Locraft &nbsp;<a href="https://locraft.sanjeevnode.in/">Live ↗</a></h4>
       248 tools for images, PDFs, documents, archives, text and developer data, plus everyday calculators and converters. Every tool runs in your browser, so Locraft never uploads your files. It installs as an app and works offline.<br/><br/>
       <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white"/>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
       <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white"/>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <h4>📱 Rewrite for Android &nbsp;<a href="https://github.com/sanjeevnode/droid-rewrite/releases/latest">Download ↗</a></h4>
       Adds Rewrite to the Android text-selection menu. Select text in any app, tap Rewrite, and a Gemini, OpenAI or Anthropic model rewrites it in the personality you choose. It uses your own API key, with no ads and no tracking.<br/><br/>
       <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
       <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white"/>
       <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"/>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🔐 AuthForge &nbsp;<a href="https://app.authforge.sanjeevnode.in/">Live ↗</a></h4>
-      Self-hosted identity platform with TOTP MFA, session and trusted-device management, and a full OAuth2 + PKCE provider so other apps can "Sign in with AuthForge". Includes a Flutter authenticator app with RFC 6238 offline codes.<br/><br/>
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🧳 PlanMyTrip &nbsp;<a href="https://planmytrip.sanjeevnode.in/">Live ↗</a></h4>
-      Group travel platform: itineraries, expense splitting, shared albums and payment collection. Razorpay with signature-verified idempotent webhooks, direct-to-S3 uploads with background thumbnailing, live activity feed over WebSockets and scheduled SES email reminders.<br/><br/>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-      <img src="https://img.shields.io/badge/AWS_S3-569A31?style=flat-square&logo=amazons3&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white"/>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🗝 MyPassword &nbsp;<a href="https://mypassword.sanjeevnode.in/">Live ↗</a></h4>
-      Zero-knowledge password vault: all cryptography runs in the browser and keys never reach the server. AES-256-GCM envelope encryption, Argon2id in WebAssembly, auto-lock after inactivity and full re-encryption on master password rotation.<br/><br/>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
-      <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white"/>
     </td>
   </tr>
 </table>

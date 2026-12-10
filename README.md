@@ -93,11 +93,11 @@
       <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
     </td>
     <td width="33%" valign="top">
-      <h4>🔗 Trimly &nbsp;<a href="https://trimly.sanjeevnode.in/">Live ↗</a></h4>
-      Secure, scalable URL shortener with an interactive responsive UI. Built on the Next.js App Router with Server Actions for optimised server-side execution and MongoDB for fast link lookups.<br/><br/>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Server_Actions-000000?style=flat-square&logo=react&logoColor=white"/>
+      <h4>🕶️ PrivacyGlass &nbsp;<a href="https://github.com/sanjeevnode/privacyglass/releases/latest">Download ↗</a></h4>
+      Native Windows app that runs WhatsApp Web with names, messages, photos and previews blurred by default. Everything runs locally, with no server, no account and no telemetry. Shift+Alt+W turns the blur on and off. Not affiliated with WhatsApp or Meta.<br/><br/>
+      <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
+      <img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
     </td>
   </tr>
 </table>

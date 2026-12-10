@@ -32,7 +32,6 @@ jobs:
           from google import genai
           import os
           import re
-          from datetime import datetime
 
           api_key = os.getenv("GEMINI_API_KEY")
 
@@ -41,7 +40,7 @@ jobs:
           try:
               response = client.models.generate_content(
                   model="gemini-3.1-flash-lite",
-                  contents="Write a short, inspiring quote for a software engineer. Keep it under 50 words."
+                  contents="Write a short, inspiring quote for a software engineer. Keep it under 50 words. Reply with the quote only: no quotation marks, no emoji and no exclamation marks."
               )
 
               quote = response.text.strip() if response.text else "Keep building. Keep learning."
@@ -49,13 +48,14 @@ jobs:
               print("Gemini error:", e)
               quote = "Keep building. Keep learning."
 
+          # One line, so the whole quote stays inside the Markdown blockquote.
+          quote = " ".join(quote.split()).strip(' "“”')
+
           with open("README.md", "r", encoding="utf-8") as f:
               content = f.read()
 
           new_block = f"""<!--QUOTE_START-->
-          <h3>✨ " {quote} "</h3>
-          
-          <em>Last updated: {datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")}</em>
+          > {quote}
           <!--QUOTE_END-->"""
 
 

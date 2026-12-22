@@ -54,6 +54,13 @@
 <table>
   <tr>
     <td width="33%" valign="top">
+      <h4>🎸 Airtone &nbsp;<a href="https://airtone.sanjeevnode.in/">Live ↗</a></h4>
+      A string instrument you play in the air. Draw strings with a pinch and pluck them with your fingertips, and each string's length sets its note. Hand tracking runs in your browser, so the webcam picture never leaves your computer.<br/><br/>
+      <img src="https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white"/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+      <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=mediapipe&logoColor=white"/>
+    </td>
+    <td width="33%" valign="top">
       <h4>🧰 Handyman &nbsp;<a href="https://github.com/sanjeevnode/handyman/releases/latest">Download ↗</a></h4>
       Free, open-source Windows app that keeps your PC tidy from the system tray. It clears junk files and old build folders, sorts your folders and closes your apps when you stop for the day. Every task is When → If → Do, and tasks run with the window closed.<br/><br/>
       <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/>
@@ -67,6 +74,8 @@
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
       <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white"/>
     </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
       <h4>📱 Rewrite for Android &nbsp;<a href="https://github.com/sanjeevnode/droid-rewrite/releases/latest">Download ↗</a></h4>
       Adds Rewrite to the Android text-selection menu. Select text in any app, tap Rewrite, and a Gemini, OpenAI or Anthropic model rewrites it in the personality you choose. It uses your own API key, with no ads and no tracking.<br/><br/>
@@ -74,8 +83,6 @@
       <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white"/>
       <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"/>
     </td>
-  </tr>
-  <tr>
     <td width="33%" valign="top">
       <h4>✍️ Win Rewrite &nbsp;<a href="https://github.com/sanjeevnode/win_rewrite_app">Code ↗</a></h4>
       Desktop utility that rewrites selected text in place via the Gemini API with a single hotkey. Works in any app, preserves your clipboard, runs from the system tray and ships with an automated Windows installer.<br/><br/>
@@ -83,14 +90,6 @@
       <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white"/>
       <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white"/>
       <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
-    </td>
-    <td width="33%" valign="top">
-      <h4>📝 BlogGen &nbsp;<a href="https://blog.sanjeevnode.in/">Live ↗</a></h4>
-      Full-stack blogging platform for writing, managing and publishing posts. Firestore security rules enforce access, Google sign-in for authors, responsive UI with Tailwind CSS and shadcn/ui, deployed on Vercel.<br/><br/>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
-      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
     </td>
     <td width="33%" valign="top">
       <h4>🕶️ PrivacyGlass &nbsp;<a href="https://github.com/sanjeevnode/privacyglass/releases/latest">Download ↗</a></h4>
